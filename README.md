@@ -16,4 +16,4 @@ Steps Completed :
 
 Issues Faced & Solutions
 - Issue : Difficulty Logged In to Claude Code
-  Solution : roubleshooted by verifying account credentials and followed the authentication flow again and ensured stable internet connection until login was successful.
+- Solution : roubleshooted by verifying account credentials and followed the authentication flow again and ensured stable internet connection until login was successful.
